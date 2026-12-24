@@ -1,0 +1,1 @@
+-keep class com.pryx.browser.RustBridge { *; }
