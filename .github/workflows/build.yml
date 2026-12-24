@@ -19,9 +19,6 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Set up Android SDK & NDK
-        uses: android-actions/setup-android@v3
-
       - name: Set up Rust toolchain & Android targets
         uses: dtolnay/rust-toolchain@stable
         with:
